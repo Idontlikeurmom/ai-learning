@@ -4,9 +4,19 @@
 
 <!-- coderabbit-ai-generated-section:v1:66ab060f26c7203f8ed9dc91d66dd98c028b50553f40eaa4f1a37f2f1d26e61e -->
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:91b14429785f5d2313676243d7d16e1fa21a1347d239a604376110f95e622777 -->
+
 # Maze Studio
 
-A small Windows maze creator rendered with Direct3D 12. Generate a random maze, edit its walls, and explore it from above. Every maze starts with coins, an exploring slime, and a blue exit. The slime searches for coins first, then creates a fresh maze when it reaches the exit.
+Created by [Idontlikeurmom](https://github.com/Idontlikeurmom).
+
+A small Windows maze creator rendered with Direct3D 12.
+
+<!-- /coderabbit-ai-generated:v1 -->
+
+Generate a random maze, edit its walls, and explore it from above. Every maze starts with coins, an exploring slime, and a blue exit. The slime searches for coins first, then creates a fresh maze when it reaches the exit.
 
 ## Build and run
 
